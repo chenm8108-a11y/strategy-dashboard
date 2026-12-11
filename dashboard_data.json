@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 13:57",
+  "generated_at": "2026-12-11 14:30",
   "doc_url": "https://docs.qq.com/sheet/DWmlnRURUbnNHd1Zu",
   "tandabing": {
     "date": "2026/12/11",
@@ -1473,7 +1473,7 @@
   },
   "hk_ipo": {
     "source": "阿斯达克·新股中心",
-    "fetched_at": "2026-12-10 13:57",
+    "fetched_at": "2026-12-11 14:30",
     "stocks": [
       {
         "code": "02437",
@@ -1524,7 +1524,7 @@
         "apply_start": "2026-12-10",
         "pricing_date": "2026-12-16",
         "result_date": "2026-12-17",
-        "sponsor": "招商证券(香港)有限公司",
+        "sponsor": "国泰君安融资有限公司",
         "mkt_cap": "23,068,800,000 - 24,564,000,000",
         "public_offer_pct": "10.00",
         "public_offer_lots": 9280
