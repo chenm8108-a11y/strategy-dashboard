@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 11:29",
+  "generated_at": "2026-12-17 05:21",
   "doc_url": "https://docs.qq.com/sheet/DWmlnRURUbnNHd1Zu",
   "tandabing": {
     "date": "2026/12/17",
@@ -1583,24 +1583,51 @@
   },
   "cb_ipo": {
     "source": "东方财富·可转债列表",
-    "apply": [],
+    "apply": [
+      {
+        "code": "113071",
+        "name": "智领转债",
+        "apply_code": "783717",
+        "stock_name": "中创智领",
+        "stock_code": "601717",
+        "apply_date": "2026-12-21",
+        "listing_date": "",
+        "scale": 40.52,
+        "rating": "AAA",
+        "transfer_price": 16.83,
+        "status": "apply"
+      },
+      {
+        "code": "113713",
+        "name": "广酒转债",
+        "apply_code": "754043",
+        "stock_name": "广州酒家",
+        "stock_code": "603043",
+        "apply_date": "2026-12-21",
+        "listing_date": "",
+        "scale": 7.73984,
+        "rating": "AA+",
+        "transfer_price": 15.29,
+        "status": "apply"
+      }
+    ],
     "listing": [],
     "error": ""
   },
   "hk_ipo": {
     "source": "阿斯达克·新股中心",
-    "fetched_at": "2026-12-16 11:29",
+    "fetched_at": "2026-12-17 05:21",
     "stocks": [
       {
         "code": "06800",
         "name": "晶存科技",
         "industry": "半导体产品及设备",
-        "price_range": "216-230",
+        "price_range": "待定",
         "lot_size": "50",
         "entry_fee": "11,615.98",
         "apply_end": "2026-12-15",
-        "dark_date": "2026-12-17",
-        "listing_date": "2026-12-18",
+        "dark_date": "",
+        "listing_date": "",
         "apply_start": "2026-12-10",
         "pricing_date": "2026-12-16",
         "result_date": "2026-12-17",
@@ -1617,6 +1644,8 @@
   "insights": [
     "转债低溢价轮动 保守/激进双版重合 10 只：皖天转债、帝欧转债、明新转债、贵燃转债、湘佳转债、优彩转债、芳源转债、海顺转债、赫达转债、百洋转债",
     "QDII基金池 69 只基金：暂停申购 25 只，不限购 6 只，其余限购",
-    "港股打新：晶存科技（06800）招股中，招股价 216-230 港元，2026-12-18 上市"
+    "可转债打新：智领转债（正股 中创智领，40.52 亿，AAA）2026-12-21 申购",
+    "可转债打新：广酒转债（正股 广州酒家，7.73984 亿，AA+）2026-12-21 申购",
+    "港股打新：晶存科技（06800）招股中，招股价 待定 港元， 上市"
   ]
 }
