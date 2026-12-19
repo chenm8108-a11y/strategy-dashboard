@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 04:48",
+  "generated_at": "2026-12-19 04:39",
   "doc_url": "https://docs.qq.com/sheet/DWmlnRURUbnNHd1Zu",
   "tandabing": {
     "date": "2026/12/18",
@@ -1611,17 +1611,17 @@
   },
   "hk_ipo": {
     "source": "阿斯达克·新股中心",
-    "fetched_at": "2026-12-18 04:48",
+    "fetched_at": "2026-12-19 04:39",
     "stocks": [
       {
         "code": "03917",
         "name": "昆仑新材",
-        "industry": "N/A",
+        "industry": "电池产品",
         "price_range": "9.03",
         "lot_size": "500",
         "entry_fee": "4,560.54",
         "apply_end": "2026-12-23",
-        "dark_date": "",
+        "dark_date": "2026-12-28",
         "listing_date": "2026-12-29",
         "apply_start": "2026-12-18",
         "pricing_date": "2026-12-18",
@@ -1634,12 +1634,12 @@
       {
         "code": "09875",
         "name": "瑶芯微",
-        "industry": "N/A",
+        "industry": "半导体产品及设备",
         "price_range": "25-32",
         "lot_size": "100",
         "entry_fee": "3,232.27",
         "apply_end": "2026-12-23",
-        "dark_date": "",
+        "dark_date": "2026-12-28",
         "listing_date": "2026-12-29",
         "apply_start": "2026-12-18",
         "pricing_date": "2026-12-24",
