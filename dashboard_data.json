@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 05:26",
+  "generated_at": "2026-12-26 05:21",
   "doc_url": "https://docs.qq.com/sheet/DWmlnRURUbnNHd1Zu",
   "tandabing": {
     "date": "2026/12/25",
@@ -1625,19 +1625,6 @@
     "source": "东方财富·可转债列表",
     "apply": [
       {
-        "code": "123292",
-        "name": "壹连转债",
-        "apply_code": "371631",
-        "stock_name": "壹连科技",
-        "stock_code": "301631",
-        "apply_date": "2026-12-25",
-        "listing_date": "",
-        "scale": 11.8,
-        "rating": "AA",
-        "transfer_price": 48.48,
-        "status": "today"
-      },
-      {
         "code": "113714",
         "name": "金海转债",
         "apply_code": "754061",
@@ -1652,6 +1639,19 @@
       }
     ],
     "listing": [
+      {
+        "code": "123292",
+        "name": "壹连转债",
+        "apply_code": "371631",
+        "stock_name": "壹连科技",
+        "stock_code": "301631",
+        "apply_date": "2026-12-25",
+        "listing_date": "",
+        "scale": 11.8,
+        "rating": "AA",
+        "transfer_price": 48.48,
+        "status": "listing"
+      },
       {
         "code": "113071",
         "name": "智领转债",
@@ -1683,7 +1683,7 @@
   },
   "hk_ipo": {
     "source": "阿斯达克·新股中心",
-    "fetched_at": "2026-12-25 05:26",
+    "fetched_at": "2026-12-26 05:21",
     "stocks": [
       {
         "code": "03917",
@@ -1698,7 +1698,7 @@
         "apply_start": "2026-12-18",
         "pricing_date": "2026-12-18",
         "result_date": "2026-12-28",
-        "sponsor": "中信建投(国际)融资有限公司",
+        "sponsor": "平安证券（香港）有限公司",
         "mkt_cap": "N/A",
         "public_offer_pct": "10.00",
         "public_offer_lots": 8937
@@ -1716,7 +1716,7 @@
         "apply_start": "2026-12-18",
         "pricing_date": "2026-12-24",
         "result_date": "2026-12-28",
-        "sponsor": "华泰金融控股(香港)有限公司",
+        "sponsor": "招商证券(香港)有限公司",
         "mkt_cap": "4,733,791,000 - 6,059,252,480",
         "public_offer_pct": "10.00",
         "public_offer_lots": 18936
@@ -1734,7 +1734,7 @@
         "apply_start": "2026-12-21",
         "pricing_date": "2026-12-28",
         "result_date": "2026-12-29",
-        "sponsor": "中国国际金融香港证券有限公司",
+        "sponsor": "浦银国际融资有限公司",
         "mkt_cap": "2,500,199,835 - 3,499,899,655",
         "public_offer_pct": "10.00",
         "public_offer_lots": 11404
@@ -1944,8 +1944,8 @@
   "insights": [
     "转债低溢价轮动 保守/激进双版重合 9 只：皖天转债、海能转债、帝欧转债、优彩转债、明新转债、铭利转债、湘佳转债、百洋转债、海顺转债",
     "QDII基金池 69 只基金：暂停申购 25 只，不限购 6 只，其余限购",
-    "可转债打新：壹连转债（正股 壹连科技，11.8 亿，AA）今日申购",
     "可转债打新：金海转债（正股 金海通，8.5 亿，AAsti）2026-12-28 申购",
+    "转债待上市：壹连转债 上市日 日期待定",
     "转债待上市：智领转债 上市日 日期待定",
     "转债待上市：广酒转债 上市日 日期待定",
     "港股打新：昆仑新材（03917）招股中，招股价 9.03 港元，2026-12-29 上市",
