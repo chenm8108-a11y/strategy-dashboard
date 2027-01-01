@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 05:46",
+  "generated_at": "2027-01-01 06:07",
   "doc_url": "https://docs.qq.com/sheet/DWmlnRURUbnNHd1Zu",
   "tandabing": {
     "date": "2026/12/31",
@@ -1737,7 +1737,7 @@
   },
   "hk_ipo": {
     "source": "阿斯达克·新股中心",
-    "fetched_at": "2026-12-31 05:46",
+    "fetched_at": "2027-01-01 06:07",
     "stocks": [
       {
         "code": "03927",
@@ -1768,7 +1768,7 @@
       {
         "code": "02887",
         "name": "哥瑞利",
-        "industry": "半导体产品及设备",
+        "industry": "系统软件",
         "price_range": "66.13-77.63",
         "lot_size": "50",
         "entry_fee": "3,920.65",
